@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PayDay СБП</string>
+    <string name="tagline">Оплата QR СБП с баланса PayDay</string>
+
+    <string name="status_enabled_title">Готово к оплате</string>
+    <string name="status_enabled_text">Выберите СБП в магазине — откроется %1$s</string>
+    <string name="status_ask_title">Готово к оплате</string>
+    <string name="status_ask_text">При оплате выберите PayDay СБП и «Всегда»</string>
+    <string name="status_disabled_title">Разрешите открывать ссылки</string>
+    <string name="step_settings_1">Включите «Открывать поддерживаемые ссылки»</string>
+    <string name="step_settings_2">«Добавить ссылку» → qr.nspk.ru</string>
+    <string name="status_taken_title">Ссылки открывает «%1$s»</string>
+    <string name="status_taken_text">Сбросьте у него «Открывать по умолчанию»</string>
+    <string name="action_open_settings">Открыть настройки</string>
+    <string name="action_open_app_settings">Настройки «%1$s»</string>
+
+    <string name="ask_title">Спрашивать перед оплатой</string>
+    <string name="ask_text">Сначала показать сумму</string>
+    <string name="bank_links_title">Ссылки банков</string>
+    <string name="bank_links_text">Выбор банка в магазине</string>
+    <string name="bank_links_banks">Банки</string>
+    <string name="bank_links_none">Не выбраны</string>
+    <string name="action_open_bot">Открыть бота</string>
+    <string name="version">Версия %1$s</string>
+
+    <string name="help_title">Как это работает</string>
+    <string name="help_1">Выберите оплату через СБП в магазине</string>
+    <string name="help_2">Ссылка откроется в PayDay СБП и перейдёт в %1$s</string>
+    <string name="help_3">Подтвердите оплату — сумма спишется с баланса</string>
+    <string name="help_share">Ссылка открылась в браузере? «Поделиться» → PayDay СБП</string>
+    <string name="help_banks">В магазине только список банков? Включите «Ссылки банков» и отметьте банк, приложения которого у вас нет</string>
+    <string name="action_help">Как это работает</string>
+    <string name="action_ok">Понятно</string>
+
+    <string name="banks_title">Выбор банков</string>
+    <string name="banks_count">Отмечено: %1$d</string>
+    <string name="banks_text">Отметьте банки, приложений которых нет на телефоне</string>
+    <string name="banks_search">Поиск банка</string>
+    <string name="banks_installed">Приложение установлено</string>
+    <string name="banks_empty">Ничего не нашлось</string>
+    <string name="action_back">Назад</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_done">Готово</string>
+
+    <string name="link_pay_title">Оплата по QR СБП</string>
+    <string name="link_pay_text">С баланса PayDay через %1$s</string>
+    <string name="action_pay">Оплатить в PayDay</string>
+    <string name="action_open_elsewhere">Открыть в банке или браузере</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_close">Закрыть</string>
+    <string name="link_failed_title">Telegram не открылся</string>
+    <string name="link_failed_text">Установите Telegram или скопируйте ссылку на бот</string>
+    <string name="action_copy_bot_link">Скопировать ссылку</string>
+    <string name="copied">Ссылка скопирована</string>
+    <string name="link_subscription_title">Это подписка СБП</string>
+    <string name="link_subscription_text">PayDay оплачивает только QR-коды. Подписку откройте в банке</string>
+    <string name="link_unsupported_title">Это не ссылка на оплату</string>
+    <string name="link_unsupported_text">PayDay СБП принимает ссылки qr.nspk.ru</string>
+    <string name="action_open_other">Открыть в другом приложении</string>
+    <string name="open_with">Открыть с помощью</string>
+</resources>

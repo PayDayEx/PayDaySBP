@@ -1,0 +1,1 @@
+First release: opening SBP qr.nspk.ru links, Share support, opt-in bank app links, setup hints, Russian and English, dark theme

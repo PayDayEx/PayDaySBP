@@ -1,0 +1,17 @@
+PayDay SBP takes payment links of the Russian Faster Payments System (SBP) and hands them to the PayDay Telegram bot. The bot opens its mini app showing the recipient and amount, where you pick a payment service and confirm paying from your PayDay balance
+
+How to use:
+• Allow the app to open qr.nspk.ru links once; the home screen shows how to do it on your phone
+• Choose SBP at checkout, scan the QR code with the camera, or tap Share on a link in the browser
+• Confirm the payment in the PayDay bot
+• If a shop only lets you pick a bank from a list, turn on "Bank links", check a bank whose app you don't have and pick it in the shop
+
+Good to know:
+• The app requests no permissions, never goes online and collects no data
+• Only the payment ID and the amount from the link are passed to the bot
+• The app accepts bank app links only after you turn that setting on and check banks yourself. It is off by default
+• If a shop launches a bank app directly by its package name, PayDay cannot take that payment
+• SBP subscriptions (account linking) are not supported
+• Telegram is required; without it the bot opens in the browser
+
+The app is not affiliated with NSPK, the Bank of Russia or any bank. Source code is available under the Apache 2.0 license

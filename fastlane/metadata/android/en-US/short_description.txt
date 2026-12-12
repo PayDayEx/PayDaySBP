@@ -1,0 +1,1 @@
+Pay SBP QR codes from your PayDay balance via the Telegram bot

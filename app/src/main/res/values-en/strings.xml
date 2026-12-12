@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PayDay SBP</string>
+    <string name="tagline">Pay SBP QR codes from your PayDay balance</string>
+
+    <string name="status_enabled_title">Ready to pay</string>
+    <string name="status_enabled_text">Choose SBP at checkout and %1$s opens</string>
+    <string name="status_ask_title">Ready to pay</string>
+    <string name="status_ask_text">At checkout pick PayDay SBP and “Always”</string>
+    <string name="status_disabled_title">Allow opening links</string>
+    <string name="step_settings_1">Turn on “Open supported links”</string>
+    <string name="step_settings_2">“Add link” → qr.nspk.ru</string>
+    <string name="status_taken_title">Links open in “%1$s”</string>
+    <string name="status_taken_text">Clear its “Open by default” setting</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_open_app_settings">“%1$s” settings</string>
+
+    <string name="ask_title">Ask before paying</string>
+    <string name="ask_text">Show the amount first</string>
+    <string name="bank_links_title">Bank links</string>
+    <string name="bank_links_text">For bank lists in shops</string>
+    <string name="bank_links_banks">Banks</string>
+    <string name="bank_links_none">None chosen</string>
+    <string name="action_open_bot">Open bot</string>
+    <string name="version">Version %1$s</string>
+
+    <string name="help_title">How it works</string>
+    <string name="help_1">Choose SBP at checkout</string>
+    <string name="help_2">The link opens in PayDay SBP and goes to %1$s</string>
+    <string name="help_3">Confirm the payment: it is charged to your balance</string>
+    <string name="help_share">Link opened in a browser? Share → PayDay SBP</string>
+    <string name="help_banks">Shop offers only a list of banks? Turn on “Bank links” and check a bank whose app you don’t have</string>
+    <string name="action_help">How it works</string>
+    <string name="action_ok">Got it</string>
+
+    <string name="banks_title">Choose banks</string>
+    <string name="banks_count">Checked: %1$d</string>
+    <string name="banks_text">Check banks whose apps are not on this phone</string>
+    <string name="banks_search">Search banks</string>
+    <string name="banks_installed">App installed</string>
+    <string name="banks_empty">Nothing found</string>
+    <string name="action_back">Back</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_done">Done</string>
+
+    <string name="link_pay_title">SBP QR payment</string>
+    <string name="link_pay_text">From your PayDay balance via %1$s</string>
+    <string name="action_pay">Pay with PayDay</string>
+    <string name="action_open_elsewhere">Open in a bank app or browser</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="link_failed_title">Telegram did not open</string>
+    <string name="link_failed_text">Install Telegram or copy the bot link</string>
+    <string name="action_copy_bot_link">Copy link</string>
+    <string name="copied">Link copied</string>
+    <string name="link_subscription_title">This is an SBP subscription</string>
+    <string name="link_subscription_text">PayDay pays QR codes only. Open the subscription in your bank app</string>
+    <string name="link_unsupported_title">Not a payment link</string>
+    <string name="link_unsupported_text">PayDay SBP accepts qr.nspk.ru links</string>
+    <string name="action_open_other">Open in another app</string>
+    <string name="open_with">Open with</string>
+</resources>
